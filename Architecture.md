@@ -13,27 +13,35 @@
 * May want to setup some infrastructure to run tests based on builds (weekly, daily, commits), do stats and report results. Similar to what we're doing in Jenkins, but less limited. Jenkins is pretty hard to work within if we want to get fancy.
 * It's starting to seem like devices, which I had been thinking of as NB and SB devices like OVS and OpenStack, aren't very different from controllers with regard to the architecture. May want `devices.controllers.*`, `devices.SB.*` and `devices.SB.*`. This should become more clear as I learn more about what we need from non-controller devices.
 * Could also just have controllers, NBs and SBs. Throw out the term/idea device. I like this for a number of reasons, including it seeming very silly to call OpenStack a device. I don't know of things we would need to talk to that don't fall into one of those three categories.
+* Controller, NB and SB abstractions could also be called plugins (s/abstraction/plugin).
 
 ## Abstractions
 * Controllers
 * Perf tests
-* Devices (SB vs NB?)
+* Soutbounds
+* Northbounds
 * Results
 
 ### Controller abstractions
 * Know how to start the controller
 * Know how to configure the controller
 * Provide an API for the tests to interact with the controller
+* Know how to get controller stats
+* Know how to stop controller
 
 ### Perf test abstractions
 * Know how to do a test
-* Consume API provided by controllers to execute the test
-* Output test results in a well-known format
+* consume controllers, use their API to do the test
+* Output result abstractions
 * Consume device abstractions if they need to interact with non-controller devices
 
-### Device abstractions
-* Know how to interact with a device. For example, pull stats off a box or change the config of a box.
+### NBs and SBs
+* Know how to interact with a NB/SB. For example, pull stats off a box/OpenStack, change the config of a box/OpenStack, 
 * Consumed by perf tests
+
+### Results abstractions
+* Produced by perf tests
+* Consumed by stats and reporting tools
 
 ### Other chunks of code that I don't want to call abstractions
 * Stats/graphing
