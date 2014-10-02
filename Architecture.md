@@ -11,12 +11,27 @@
 * Need to be able to run stats against results.
 * May want to be able to do fancy things with results/stats, like building complex reports or publishing them to some well-known site.
 * May want to setup some infrastructure to run tests based on builds (weekly, daily, commits), do stats and report results. Similar to what we're doing in Jenkins, but less limited. Jenkins is pretty hard to work within if we want to get fancy.
+* It's starting to seem like devices, which I had been thinking of as NB and SB devices like OVS and OpenStack, aren't very different from controllers with regard to the architecture. May want `devices.controllers.*`, `devices.SB.*` and `devices.SB.*`. This should become more clear as I learn more about what we need from non-controller devices.
 
 ## Abstractions
 * Controllers
 * Perf tests
 * Devices (SB vs NB?)
 * Results
+
+### Controller abstractions
+* Know how to start the controller
+* Know how to configure the controller
+* Provide an API for the tests to interact with the controller
+
+### Perf test abstractions
+* Know how to do a test
+* Consume API provided by controllers to execute the test
+* Output test results in a well-known format
+* Consume device abstractions if they need to interact with non-controller devices
+
+### Device abstractions
+* Know how to interact with a device. For example, pull stats off a box or change the config of a box.
 
 ### Other chunks of code that I don't want to call abstractions
 * Stats/graphing
