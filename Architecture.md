@@ -10,3 +10,14 @@
 * Need to standardize how results are reported by tests.
 * Need to be able to run stats against results.
 * May want to be able to do fancy things with results/stats, like building complex reports or publishing them to some well-known site.
+* May want to setup some infrastructure to run tests based on builds (weekly, daily, commits), do stats and report results. Similar to what we're doing in Jenkins, but less limited. Jenkins is pretty hard to work within if we want to get fancy.
+
+## Abstractions
+* Controllers
+* Perf tests
+* Devices (SB vs NB?)
+* Results
+
+### Other chunks of code that I don't want to call abstractions
+* Stats/graphing
+* Reporting (some nice format to some usable place)
