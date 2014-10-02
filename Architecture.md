@@ -12,6 +12,7 @@
 * May want to be able to do fancy things with results/stats, like building complex reports or publishing them to some well-known site.
 * May want to setup some infrastructure to run tests based on builds (weekly, daily, commits), do stats and report results. Similar to what we're doing in Jenkins, but less limited. Jenkins is pretty hard to work within if we want to get fancy.
 * It's starting to seem like devices, which I had been thinking of as NB and SB devices like OVS and OpenStack, aren't very different from controllers with regard to the architecture. May want `devices.controllers.*`, `devices.SB.*` and `devices.SB.*`. This should become more clear as I learn more about what we need from non-controller devices.
+* Could also just have controllers, NBs and SBs. Throw out the term/idea device. I like this for a number of reasons, including it seeming very silly to call OpenStack a device. I don't know of things we would need to talk to that don't fall into one of those three categories.
 
 ## Abstractions
 * Controllers
@@ -32,6 +33,7 @@
 
 ### Device abstractions
 * Know how to interact with a device. For example, pull stats off a box or change the config of a box.
+* Consumed by perf tests
 
 ### Other chunks of code that I don't want to call abstractions
 * Stats/graphing
