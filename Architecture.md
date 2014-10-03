@@ -14,6 +14,7 @@
 * It's starting to seem like devices, which I had been thinking of as NB and SB devices like OVS and OpenStack, aren't very different from controllers with regard to the architecture. May want `devices.controllers.*`, `devices.SB.*` and `devices.SB.*`. This should become more clear as I learn more about what we need from non-controller devices.
 * Could also just have controllers, NBs and SBs. Throw out the term/idea device. I like this for a number of reasons, including it seeming very silly to call OpenStack a device. I don't know of things we would need to talk to that don't fall into one of those three categories.
 * Controller, NB and SB abstractions could also be called plugins (s/abstraction/plugin).
+* Need support for simulating complex topologies, and/or allocating topologies.
 
 ## Abstractions
 * Controllers
