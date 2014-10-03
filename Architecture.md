@@ -15,6 +15,7 @@
 * Could also just have controllers, NBs and SBs. Throw out the term/idea device. I like this for a number of reasons, including it seeming very silly to call OpenStack a device. I don't know of things we would need to talk to that don't fall into one of those three categories.
 * Controller, NB and SB abstractions could also be called plugins (s/abstraction/plugin).
 * Need support for simulating complex topologies, and/or allocating topologies.
+* Should contact Mathieu Lemay about CoreOS/Docker version of ODL. Standing up controllers that way would be very nice.
 
 ## Abstractions
 * Controllers
