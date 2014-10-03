@@ -1,5 +1,8 @@
 ### Requirements
 
+* Must be able to start controller instances. ODL support will can come first, but should generalize to multiple controllers.
+* Support integration with NB parts of ecosystem, like OpenStack.
+
 * Will need to stand up controller(s). Should generalize to support multiple controllers eventually.
 * Should contact Mathieu Lemay about CoreOS Docker work. Would be nice to stand up ODL that way.
 * Should support OpenStack integration/perf testing as quickly as possible (real use case).
