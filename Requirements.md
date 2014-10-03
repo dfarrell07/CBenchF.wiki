@@ -1,14 +1,12 @@
 ### Requirements
 
 * Must be able to start controller instances. ODL support will can come first, but should generalize to multiple controllers.
-* Support integration with NB parts of ecosystem, like OpenStack.
-
-* Will need to stand up controller(s). Should generalize to support multiple controllers eventually.
-* Should contact Mathieu Lemay about CoreOS Docker work. Would be nice to stand up ODL that way.
-* Should support OpenStack integration/perf testing as quickly as possible (real use case).
-* Should have library of tests that can be run against any controller. Use IETF proposal as initial set.
-* Need stats collection mechanisms. Should generalize to support many devices (servers, vswitches, physical hardware).
-* Should be easy to stand up dev env for running the framework. Vagrant and Docker are possibly good options.
-* Solid docs
-* Solid UT/IT
-* Appropriate language choice, Python
+* Must support integration with northbound parts of ecosystem, like OpenStack.
+* Must support integration with southbound parts of ecosystem, like Open vSwitch and physical hardware.
+* Must have library of performance tests that can be run against controllers. May use [this IETF proposal](http://tools.ietf.org/html/draft-bhuvan-bmwg-of-controller-benchmarking-00) as a starting point.
+* Must be able to collect stats from NB/SB devices.
+* Must have very good documentation, including docstrings, user guides and a thorough README.
+* Must have a solid suite of unit tests, to verify that the code actually works and to lower the barrier of entry for contributors (easy assurance that they didn't break anything).
+* Must be easy to stand up a development environment, both for running the framework and contributing. Vagrant and Docker are tools that may make this easier and should be considered.
+* Must be written in an appropriate language. Should allow developers to read and understand the codebase quickly, should prevent unnecessary effort (stdlib calls over re-implementation), should allow critical paths to be optimized if necessary. Planning on using Python.
+* Should support simulating network complex topologies, and/or allocating actual topologies.
