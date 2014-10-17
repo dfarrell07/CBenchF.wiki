@@ -4,9 +4,9 @@ This is a rough brain dump of possible tests for eventual inclusion in CBenchF's
 
 The [IETF draft](http://tools.ietf.org/html/draft-bhuvan-bmwg-of-controller-benchmarking-00) I've been talking about for quite some time has been [updated](http://tools.ietf.org/html/draft-bhuvan-bmwg-of-controller-benchmarking-01) (thanks @ Bhuvaneswaran Vengainathan for pinging me about the update).
 
-## Mark Tassinari's Suggestions
+## Mark Tassinari + Colleagues' Suggestions
 
-These are taken directly out of an email from Mark Tassinari. All credit to him.
+These are taken directly out of an email from Mark Tassinari. All credit to him and his colleagues.
 
 ### Controller Performance Tests
 1.  Single node performance metrics  (repeat test 1,2,3 on OF1.0 switches, OF1.3 switches, unsecured & TLS secured connections)
