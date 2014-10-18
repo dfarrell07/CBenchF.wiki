@@ -10,12 +10,12 @@ Running Sphinx v1.2.3
 loading pickled environment... not yet created
 building [html]: targets for 1 source files that are out of date
 updating environment: 1 added, 0 changed, 0 removed
-reading sources... [100%] index                                                             
+reading sources... [100%] index
 looking for now-outdated files... none found
 pickling environment... done
 checking consistency... done
 preparing documents... done
-writing output... [100%] index                                                              
+writing output... [100%] index
 writing additional files... genindex search
 copying static files... done
 copying extra files... done
