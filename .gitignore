@@ -1,0 +1,5 @@
+# Vim tmp files
+*.swp
+*.swo
+*.swn
+*.swm
