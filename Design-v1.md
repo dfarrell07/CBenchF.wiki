@@ -42,7 +42,7 @@ It would be cool to run CBenchF against some stable a set of controller/test pai
 
 Stands up ODL via Puppet mod, maybe punted to another abstraction
 
-#### <some other controller>
+#### `<some other controller>`
 
 It would be helpful for a number of reasons (better arch design, test result comparison) to support running perf tests against more than one controller.
 
